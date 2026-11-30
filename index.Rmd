@@ -202,6 +202,7 @@ This list began as part of the group project for the 2011 edition of my graduate
 
 ### Mapping, GIS, & GPS
 
+1. [HooMap](https://hoomap.com/): browser-based tool for mapping and exploring geographic data from CSV and Excel files and create distribution maps, heatmaps and choropleth maps, animate animal movements, and more. `r fa("apple", fill="gray")` `r fa("android", fill = "gray")`
 1. [GPS Essentials](https://play.google.com/store/apps/details?id=com.mictale.gpsessentials&hl=en_US&gl=US) `r fa("apple", fill="gray")` `r fa("android", fill = "gray")`
 1. [iGIS](https://www.geometry.com.au/) `r fa("apple", fill="gray")` `r fa("android", fill = "gray")`
 <!-- 1. [ArcGIS AppStudio](https://www.esri.com/en-us/arcgis/products/arcgis-appstudio/overview)   -->
